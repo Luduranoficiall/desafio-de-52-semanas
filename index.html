@@ -1,0 +1,17 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Desafio de 52 Semanas | Luduranoficiall</title><meta name="description" content="Eu criei uma trilha de 52 semanas para você organizar depósitos fixos ou crescentes, sem promessa de rendimento."><link rel="stylesheet" href="assets/style.css"></head>
+<body><a class="skip" href="#trilha">Ir para a trilha</a><header><p class="brand">LUDURANOFICIALL</p><h1>Desafio de 52 Semanas</h1><p>Eu transformo o desafio em uma trilha clara: você escolhe a data e o ritmo, marca o que realmente guardou e enxerga atrasos sem maquiagem.</p><p class="price">A partir de R$ 29,90 <span>from US$ 6 · desde € 5</span></p><p class="honest">Eu organizo depósitos definidos por você. Eu não prometo rendimento, juros, lucro ou que a meta será alcançada.</p></header>
+<main><section aria-labelledby="configTitulo"><h2 id="configTitulo">Meu desafio</h2><form id="configForm" novalidate>
+<label>Objetivo <input id="goal" maxlength="80" placeholder="Exemplo: reserva da família"></label>
+<label>Data de início <input id="start" type="date" required></label>
+<label>Ritmo <select id="mode"><option value="crescente">Crescente</option><option value="fixo">Valor fixo</option></select></label>
+<label>Valor da primeira semana (R$) <input id="base" inputmode="decimal" required value="5,00"></label>
+<label id="incWrap">Aumento por semana (R$) <input id="increment" inputmode="decimal" value="5,00"></label>
+<button type="submit">Salvar configuração</button></form><p id="message" role="status" aria-live="polite"></p>
+<p class="note">Ao trocar data ou valores, eu mantenho as semanas já marcadas e os valores reais digitados. Confira a trilha depois da mudança.</p></section>
+<section aria-labelledby="resumoTitulo"><h2 id="resumoTitulo">Resumo real</h2><div id="cards" class="cards"></div><label class="progressLabel">Progresso do dinheiro guardado <progress id="progress" max="100" value="0"></progress></label><p id="alerts"></p>
+<div class="actions"><button id="csv" type="button">Exportar CSV</button><button id="print" type="button">Imprimir ou salvar em PDF</button><button id="reset" class="danger" type="button">Reiniciar desafio</button></div></section>
+<section id="trilha" aria-labelledby="trilhaTitulo"><h2 id="trilhaTitulo">Trilha das 52 semanas</h2><p>Marque somente depois de guardar. Se guardou outro valor, edite o valor real daquela semana.</p><div id="weeks" class="weeks"></div></section>
+<section><h2>Privacidade e limites</h2><p>Eu salvo tudo somente no armazenamento local deste navegador, sem conta e sem servidor. Isso não é criptografia: quem usa seu aparelho desbloqueado pode ver os dados. Limpar o navegador pode apagar a trilha, por isso eu recomendo exportar o CSV como cópia.</p></section></main>
+<footer><p>Eu sou Lucas Duran, fundador da Luduranoficiall. A empresa é de São José dos Campos, SP, trabalha 100% home office e atende o Brasil inteiro.</p><p>CNPJ MEI 65.222.435/0001-26</p></footer>
+<a class="whats" href="https://wa.me/5512996262600" target="_blank" rel="noopener noreferrer" aria-label="Falar comigo no WhatsApp">WhatsApp</a>
+<script src="assets/core.js"></script><script src="assets/app.js"></script></body></html>
