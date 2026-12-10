@@ -25,4 +25,5 @@ t("zero travessões",()=>{if(/[\u2014\u2013]/.test(text))throw Error("travessão
 t("CSP e sem rede",()=>{const h=fs.readFileSync(path.join(root,"index.html"),"utf8");if(!h.includes("connect-src 'none'")||/fetch\(|XMLHttpRequest/.test(text))throw Error("rede")});
 t("sem promessa de rendimento",()=>{if(!text.includes("não prometo rendimento"))throw Error("aviso")});
 t("confirmação e localStorage",()=>{if(!text.includes("confirm(")||!text.includes("localStorage"))throw Error("fluxo")});
+t("rótulos e campos sem sobreposição",()=>{const css=fs.readFileSync(path.join(root,"assets/style.css"),"utf8");for(const x of["label{display:grid;gap:6px;font-weight:650;min-width:0","input,select,button{width:100%;min-width:0;max-width:100%","minmax(min(220px,100%),1fr)"])if(!css.includes(x))throw Error(x)});
 console.log(`${n-f}/${n} testes aprovados`);process.exit(f?1:0);
